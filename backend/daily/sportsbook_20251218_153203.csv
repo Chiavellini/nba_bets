@@ -1,0 +1,625 @@
+event_id,sport_title,home_team,away_team,commence_time,bookmaker_key,bookmaker_title,market_key,outcome_name,price
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,fanduel,FanDuel,h2h,Atlanta Hawks,1.5
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,fanduel,FanDuel,h2h,Charlotte Hornets,2.68
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,fanduel,FanDuel,spreads,Atlanta Hawks,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,fanduel,FanDuel,spreads,Charlotte Hornets,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,fanduel,FanDuel,totals,Over,1.95
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,fanduel,FanDuel,totals,Under,1.87
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,h2h,Atlanta Hawks,1.46
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,h2h,Charlotte Hornets,2.72
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,spreads,Atlanta Hawks,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,spreads,Charlotte Hornets,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,draftkings,DraftKings,h2h,Atlanta Hawks,1.44
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,draftkings,DraftKings,h2h,Charlotte Hornets,2.85
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,draftkings,DraftKings,spreads,Atlanta Hawks,1.87
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,draftkings,DraftKings,spreads,Charlotte Hornets,1.95
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,draftkings,DraftKings,totals,Over,1.89
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,draftkings,DraftKings,totals,Under,1.93
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betrivers,BetRivers,h2h,Atlanta Hawks,1.45
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betrivers,BetRivers,h2h,Charlotte Hornets,2.7
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betrivers,BetRivers,spreads,Atlanta Hawks,1.88
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betrivers,BetRivers,spreads,Charlotte Hornets,1.89
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betmgm,BetMGM,h2h,Atlanta Hawks,1.45
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betmgm,BetMGM,h2h,Charlotte Hornets,2.8
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betmgm,BetMGM,spreads,Atlanta Hawks,1.87
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betmgm,BetMGM,spreads,Charlotte Hornets,1.95
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betmgm,BetMGM,totals,Over,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betmgm,BetMGM,totals,Under,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,h2h,Atlanta Hawks,1.47
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,h2h,Charlotte Hornets,2.85
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,spreads,Atlanta Hawks,1.97
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,spreads,Charlotte Hornets,1.92
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,totals,Over,1.88
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,totals,Under,1.98
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,h2h,Atlanta Hawks,1.47
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,h2h,Charlotte Hornets,2.83
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,spreads,Atlanta Hawks,1.93
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,spreads,Charlotte Hornets,1.88
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.87
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.95
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betus,BetUS,h2h,Atlanta Hawks,1.48
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betus,BetUS,h2h,Charlotte Hornets,2.8
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betus,BetUS,spreads,Atlanta Hawks,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betus,BetUS,spreads,Charlotte Hornets,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betus,BetUS,totals,Over,1.87
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,betus,BetUS,totals,Under,1.95
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,bovada,Bovada,h2h,Atlanta Hawks,1.48
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,bovada,Bovada,h2h,Charlotte Hornets,2.75
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,bovada,Bovada,spreads,Atlanta Hawks,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,bovada,Bovada,spreads,Charlotte Hornets,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,bovada,Bovada,totals,Over,1.91
+ccd70223755e6c12d9d884e48b5f8ba8,NBA,Charlotte Hornets,Atlanta Hawks,2025-12-19T00:10:00Z,bovada,Bovada,totals,Under,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,fanduel,FanDuel,h2h,Indiana Pacers,2.72
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,fanduel,FanDuel,h2h,New York Knicks,1.49
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,fanduel,FanDuel,spreads,Indiana Pacers,1.94
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,fanduel,FanDuel,spreads,New York Knicks,1.88
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,fanduel,FanDuel,totals,Over,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,fanduel,FanDuel,totals,Under,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,h2h,Indiana Pacers,2.73
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,h2h,New York Knicks,1.46
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,spreads,Indiana Pacers,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,spreads,New York Knicks,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,draftkings,DraftKings,h2h,Indiana Pacers,2.64
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,draftkings,DraftKings,h2h,New York Knicks,1.51
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,draftkings,DraftKings,spreads,Indiana Pacers,1.95
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,draftkings,DraftKings,spreads,New York Knicks,1.87
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,draftkings,DraftKings,totals,Over,1.93
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,draftkings,DraftKings,totals,Under,1.89
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betrivers,BetRivers,h2h,Indiana Pacers,2.65
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betrivers,BetRivers,h2h,New York Knicks,1.48
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betrivers,BetRivers,spreads,Indiana Pacers,1.87
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betrivers,BetRivers,spreads,New York Knicks,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betmgm,BetMGM,h2h,Indiana Pacers,2.7
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betmgm,BetMGM,h2h,New York Knicks,1.48
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betmgm,BetMGM,spreads,Indiana Pacers,1.95
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betmgm,BetMGM,spreads,New York Knicks,1.87
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betmgm,BetMGM,totals,Over,1.95
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betmgm,BetMGM,totals,Under,1.87
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,h2h,Indiana Pacers,2.66
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,h2h,New York Knicks,1.53
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,spreads,Indiana Pacers,1.98
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,spreads,New York Knicks,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,totals,Over,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,lowvig,LowVig.ag,totals,Under,1.96
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,h2h,Indiana Pacers,2.65
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,h2h,New York Knicks,1.53
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,spreads,Indiana Pacers,1.94
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,spreads,New York Knicks,1.88
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.88
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.93
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betus,BetUS,h2h,Indiana Pacers,2.63
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betus,BetUS,h2h,New York Knicks,1.53
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betus,BetUS,spreads,Indiana Pacers,1.95
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betus,BetUS,spreads,New York Knicks,1.87
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betus,BetUS,totals,Over,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,betus,BetUS,totals,Under,1.91
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,bovada,Bovada,h2h,Indiana Pacers,2.65
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,bovada,Bovada,h2h,New York Knicks,1.51
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,bovada,Bovada,spreads,Indiana Pacers,1.87
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,bovada,Bovada,spreads,New York Knicks,1.95
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,bovada,Bovada,totals,Over,1.95
+2bb8bd2a1fb11a18c2b3fa2b3aac1834,NBA,Indiana Pacers,New York Knicks,2025-12-19T00:10:00Z,bovada,Bovada,totals,Under,1.87
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,fanduel,FanDuel,h2h,Brooklyn Nets,3.25
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,fanduel,FanDuel,h2h,Miami Heat,1.36
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,fanduel,FanDuel,spreads,Brooklyn Nets,1.89
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,fanduel,FanDuel,spreads,Miami Heat,1.93
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,fanduel,FanDuel,totals,Over,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,fanduel,FanDuel,totals,Under,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,draftkings,DraftKings,h2h,Brooklyn Nets,3.2
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,draftkings,DraftKings,h2h,Miami Heat,1.37
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,draftkings,DraftKings,spreads,Brooklyn Nets,1.87
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,draftkings,DraftKings,spreads,Miami Heat,1.95
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,draftkings,DraftKings,totals,Over,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,draftkings,DraftKings,totals,Under,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,mybookieag,MyBookie.ag,h2h,Brooklyn Nets,3.26
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,mybookieag,MyBookie.ag,h2h,Miami Heat,1.35
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,mybookieag,MyBookie.ag,spreads,Brooklyn Nets,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,mybookieag,MyBookie.ag,spreads,Miami Heat,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betrivers,BetRivers,h2h,Brooklyn Nets,3.15
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betrivers,BetRivers,h2h,Miami Heat,1.36
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betrivers,BetRivers,spreads,Brooklyn Nets,1.89
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betrivers,BetRivers,spreads,Miami Heat,1.88
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betmgm,BetMGM,h2h,Brooklyn Nets,3.2
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betmgm,BetMGM,h2h,Miami Heat,1.36
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betmgm,BetMGM,spreads,Brooklyn Nets,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betmgm,BetMGM,spreads,Miami Heat,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betmgm,BetMGM,totals,Over,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betmgm,BetMGM,totals,Under,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,lowvig,LowVig.ag,h2h,Brooklyn Nets,3.25
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,lowvig,LowVig.ag,h2h,Miami Heat,1.37
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,lowvig,LowVig.ag,spreads,Brooklyn Nets,1.94
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,lowvig,LowVig.ag,spreads,Miami Heat,1.94
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,lowvig,LowVig.ag,totals,Over,1.88
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,lowvig,LowVig.ag,totals,Under,1.98
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betonlineag,BetOnline.ag,h2h,Brooklyn Nets,3.22
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betonlineag,BetOnline.ag,h2h,Miami Heat,1.37
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betonlineag,BetOnline.ag,spreads,Brooklyn Nets,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betonlineag,BetOnline.ag,spreads,Miami Heat,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betonlineag,BetOnline.ag,totals,Over,1.87
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betonlineag,BetOnline.ag,totals,Under,1.95
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betus,BetUS,h2h,Brooklyn Nets,3.3
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betus,BetUS,h2h,Miami Heat,1.36
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betus,BetUS,spreads,Brooklyn Nets,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betus,BetUS,spreads,Miami Heat,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betus,BetUS,totals,Over,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,betus,BetUS,totals,Under,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,bovada,Bovada,h2h,Brooklyn Nets,3.1
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,bovada,Bovada,h2h,Miami Heat,1.4
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,bovada,Bovada,spreads,Brooklyn Nets,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,bovada,Bovada,spreads,Miami Heat,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,bovada,Bovada,totals,Over,1.91
+ec6d61cb03f048a8ced4fa2bb3bb7b03,NBA,Brooklyn Nets,Miami Heat,2025-12-19T00:40:00Z,bovada,Bovada,totals,Under,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,fanduel,FanDuel,h2h,Houston Rockets,1.24
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,fanduel,FanDuel,h2h,New Orleans Pelicans,4.3
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,fanduel,FanDuel,spreads,Houston Rockets,1.88
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,fanduel,FanDuel,spreads,New Orleans Pelicans,1.94
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,fanduel,FanDuel,totals,Over,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,fanduel,FanDuel,totals,Under,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,h2h,Houston Rockets,1.24
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,h2h,New Orleans Pelicans,4.16
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,spreads,Houston Rockets,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,spreads,New Orleans Pelicans,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,draftkings,DraftKings,h2h,Houston Rockets,1.24
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,draftkings,DraftKings,h2h,New Orleans Pelicans,4.3
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,draftkings,DraftKings,spreads,Houston Rockets,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,draftkings,DraftKings,spreads,New Orleans Pelicans,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,draftkings,DraftKings,totals,Over,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,draftkings,DraftKings,totals,Under,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betrivers,BetRivers,h2h,Houston Rockets,1.21
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betrivers,BetRivers,h2h,New Orleans Pelicans,4.4
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betrivers,BetRivers,spreads,Houston Rockets,1.88
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betrivers,BetRivers,spreads,New Orleans Pelicans,1.88
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,lowvig,LowVig.ag,h2h,Houston Rockets,1.24
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,lowvig,LowVig.ag,h2h,New Orleans Pelicans,4.32
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,lowvig,LowVig.ag,spreads,Houston Rockets,1.96
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,lowvig,LowVig.ag,spreads,New Orleans Pelicans,1.93
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,lowvig,LowVig.ag,totals,Over,1.93
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,lowvig,LowVig.ag,totals,Under,1.93
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,h2h,Houston Rockets,1.24
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,h2h,New Orleans Pelicans,4.27
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,spreads,Houston Rockets,1.93
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,spreads,New Orleans Pelicans,1.89
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betmgm,BetMGM,h2h,Houston Rockets,1.24
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betmgm,BetMGM,h2h,New Orleans Pelicans,4.25
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betmgm,BetMGM,spreads,Houston Rockets,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betmgm,BetMGM,spreads,New Orleans Pelicans,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betmgm,BetMGM,totals,Over,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betmgm,BetMGM,totals,Under,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betus,BetUS,h2h,Houston Rockets,1.24
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betus,BetUS,h2h,New Orleans Pelicans,4.3
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betus,BetUS,spreads,Houston Rockets,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betus,BetUS,spreads,New Orleans Pelicans,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betus,BetUS,totals,Over,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,betus,BetUS,totals,Under,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,bovada,Bovada,h2h,Houston Rockets,1.24
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,bovada,Bovada,h2h,New Orleans Pelicans,4.05
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,bovada,Bovada,spreads,Houston Rockets,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,bovada,Bovada,spreads,New Orleans Pelicans,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,bovada,Bovada,totals,Over,1.91
+4cece5fd2474ad97c387333029d56ccf,NBA,New Orleans Pelicans,Houston Rockets,2025-12-19T01:10:00Z,bovada,Bovada,totals,Under,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,fanduel,FanDuel,h2h,Los Angeles Clippers,10.0
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,fanduel,FanDuel,h2h,Oklahoma City Thunder,1.06
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,fanduel,FanDuel,spreads,Los Angeles Clippers,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,fanduel,FanDuel,spreads,Oklahoma City Thunder,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,fanduel,FanDuel,totals,Over,1.89
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,fanduel,FanDuel,totals,Under,1.93
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,h2h,Los Angeles Clippers,10.27
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,h2h,Oklahoma City Thunder,1.05
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,spreads,Los Angeles Clippers,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,spreads,Oklahoma City Thunder,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,draftkings,DraftKings,h2h,Los Angeles Clippers,10.5
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,draftkings,DraftKings,h2h,Oklahoma City Thunder,1.06
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,draftkings,DraftKings,spreads,Los Angeles Clippers,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,draftkings,DraftKings,spreads,Oklahoma City Thunder,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,draftkings,DraftKings,totals,Over,1.89
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,draftkings,DraftKings,totals,Under,1.93
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betrivers,BetRivers,h2h,Los Angeles Clippers,8.5
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betrivers,BetRivers,h2h,Oklahoma City Thunder,1.07
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betrivers,BetRivers,spreads,Los Angeles Clippers,1.88
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betrivers,BetRivers,spreads,Oklahoma City Thunder,1.89
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,lowvig,LowVig.ag,h2h,Los Angeles Clippers,10.89
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,lowvig,LowVig.ag,h2h,Oklahoma City Thunder,1.06
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,lowvig,LowVig.ag,spreads,Los Angeles Clippers,1.94
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,lowvig,LowVig.ag,spreads,Oklahoma City Thunder,1.94
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,lowvig,LowVig.ag,totals,Over,1.96
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,lowvig,LowVig.ag,totals,Under,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,h2h,Los Angeles Clippers,10.45
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,h2h,Oklahoma City Thunder,1.06
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,spreads,Los Angeles Clippers,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,spreads,Oklahoma City Thunder,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.93
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.88
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betmgm,BetMGM,h2h,Los Angeles Clippers,10.5
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betmgm,BetMGM,h2h,Oklahoma City Thunder,1.05
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betmgm,BetMGM,spreads,Los Angeles Clippers,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betmgm,BetMGM,spreads,Oklahoma City Thunder,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betmgm,BetMGM,totals,Over,1.87
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betmgm,BetMGM,totals,Under,1.95
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betus,BetUS,h2h,Los Angeles Clippers,10.5
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betus,BetUS,h2h,Oklahoma City Thunder,1.06
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betus,BetUS,spreads,Los Angeles Clippers,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betus,BetUS,spreads,Oklahoma City Thunder,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betus,BetUS,totals,Over,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,betus,BetUS,totals,Under,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,bovada,Bovada,h2h,Los Angeles Clippers,9.0
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,bovada,Bovada,h2h,Oklahoma City Thunder,1.06
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,bovada,Bovada,spreads,Los Angeles Clippers,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,bovada,Bovada,spreads,Oklahoma City Thunder,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,bovada,Bovada,totals,Over,1.91
+4ea922e941f71ff0b977d5cb44ede892,NBA,Oklahoma City Thunder,Los Angeles Clippers,2025-12-19T01:10:00Z,bovada,Bovada,totals,Under,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,fanduel,FanDuel,h2h,Milwaukee Bucks,2.38
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,fanduel,FanDuel,h2h,Toronto Raptors,1.61
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,fanduel,FanDuel,spreads,Milwaukee Bucks,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,fanduel,FanDuel,spreads,Toronto Raptors,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,fanduel,FanDuel,totals,Over,1.93
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,fanduel,FanDuel,totals,Under,1.89
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,h2h,Milwaukee Bucks,2.42
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,h2h,Toronto Raptors,1.57
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,spreads,Milwaukee Bucks,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,spreads,Toronto Raptors,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,draftkings,DraftKings,h2h,Milwaukee Bucks,2.45
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,draftkings,DraftKings,h2h,Toronto Raptors,1.57
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,draftkings,DraftKings,spreads,Milwaukee Bucks,1.85
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,draftkings,DraftKings,spreads,Toronto Raptors,1.98
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,draftkings,DraftKings,totals,Over,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,draftkings,DraftKings,totals,Under,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betrivers,BetRivers,h2h,Milwaukee Bucks,2.5
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betrivers,BetRivers,h2h,Toronto Raptors,1.53
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betrivers,BetRivers,spreads,Milwaukee Bucks,1.88
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betrivers,BetRivers,spreads,Toronto Raptors,1.89
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,lowvig,LowVig.ag,h2h,Milwaukee Bucks,2.5
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,lowvig,LowVig.ag,h2h,Toronto Raptors,1.59
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,lowvig,LowVig.ag,spreads,Milwaukee Bucks,1.94
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,lowvig,LowVig.ag,spreads,Toronto Raptors,1.94
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,lowvig,LowVig.ag,totals,Over,1.93
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,lowvig,LowVig.ag,totals,Under,1.93
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,h2h,Milwaukee Bucks,2.49
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,h2h,Toronto Raptors,1.59
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,spreads,Milwaukee Bucks,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,spreads,Toronto Raptors,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betmgm,BetMGM,h2h,Milwaukee Bucks,2.5
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betmgm,BetMGM,h2h,Toronto Raptors,1.54
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betmgm,BetMGM,spreads,Milwaukee Bucks,1.85
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betmgm,BetMGM,spreads,Toronto Raptors,1.98
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betmgm,BetMGM,totals,Over,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betmgm,BetMGM,totals,Under,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betus,BetUS,h2h,Milwaukee Bucks,2.46
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betus,BetUS,h2h,Toronto Raptors,1.59
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betus,BetUS,spreads,Milwaukee Bucks,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betus,BetUS,spreads,Toronto Raptors,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betus,BetUS,totals,Over,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,betus,BetUS,totals,Under,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,bovada,Bovada,h2h,Milwaukee Bucks,2.8
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,bovada,Bovada,h2h,Toronto Raptors,1.45
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,bovada,Bovada,spreads,Milwaukee Bucks,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,bovada,Bovada,spreads,Toronto Raptors,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,bovada,Bovada,totals,Over,1.91
+2eab746d00beb04428e0014d976ee174,NBA,Milwaukee Bucks,Toronto Raptors,2025-12-19T01:10:00Z,bovada,Bovada,totals,Under,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,fanduel,FanDuel,h2h,San Antonio Spurs,1.09
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,fanduel,FanDuel,h2h,Washington Wizards,8.0
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,fanduel,FanDuel,spreads,San Antonio Spurs,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,fanduel,FanDuel,spreads,Washington Wizards,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,fanduel,FanDuel,totals,Over,1.88
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,fanduel,FanDuel,totals,Under,1.94
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,lowvig,LowVig.ag,h2h,San Antonio Spurs,1.09
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,lowvig,LowVig.ag,h2h,Washington Wizards,8.33
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,lowvig,LowVig.ag,spreads,San Antonio Spurs,1.9
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,lowvig,LowVig.ag,spreads,Washington Wizards,1.99
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,lowvig,LowVig.ag,totals,Over,1.93
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,lowvig,LowVig.ag,totals,Under,1.93
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,h2h,San Antonio Spurs,1.09
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,h2h,Washington Wizards,8.09
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,spreads,San Antonio Spurs,1.87
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,spreads,Washington Wizards,1.95
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,h2h,San Antonio Spurs,1.08
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,h2h,Washington Wizards,8.32
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,spreads,San Antonio Spurs,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,spreads,Washington Wizards,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,draftkings,DraftKings,h2h,San Antonio Spurs,1.08
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,draftkings,DraftKings,h2h,Washington Wizards,8.5
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,draftkings,DraftKings,spreads,San Antonio Spurs,1.89
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,draftkings,DraftKings,spreads,Washington Wizards,1.93
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,draftkings,DraftKings,totals,Over,1.87
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,draftkings,DraftKings,totals,Under,1.95
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betmgm,BetMGM,h2h,San Antonio Spurs,1.08
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betmgm,BetMGM,h2h,Washington Wizards,8.5
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betmgm,BetMGM,spreads,San Antonio Spurs,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betmgm,BetMGM,spreads,Washington Wizards,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betmgm,BetMGM,totals,Over,1.95
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betmgm,BetMGM,totals,Under,1.87
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betrivers,BetRivers,h2h,San Antonio Spurs,1.1
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betrivers,BetRivers,h2h,Washington Wizards,7.0
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betrivers,BetRivers,spreads,San Antonio Spurs,1.88
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betrivers,BetRivers,spreads,Washington Wizards,1.88
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betus,BetUS,h2h,San Antonio Spurs,1.09
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betus,BetUS,h2h,Washington Wizards,8.0
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betus,BetUS,spreads,San Antonio Spurs,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betus,BetUS,spreads,Washington Wizards,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betus,BetUS,totals,Over,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,betus,BetUS,totals,Under,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,bovada,Bovada,h2h,San Antonio Spurs,1.09
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,bovada,Bovada,h2h,Washington Wizards,7.5
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,bovada,Bovada,spreads,San Antonio Spurs,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,bovada,Bovada,spreads,Washington Wizards,1.91
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,bovada,Bovada,totals,Over,1.87
+6fd5c149ef554d9a2a30108f9937927c,NBA,San Antonio Spurs,Washington Wizards,2025-12-19T01:10:00Z,bovada,Bovada,totals,Under,1.95
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,fanduel,FanDuel,h2h,Dallas Mavericks,3.25
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,fanduel,FanDuel,h2h,Detroit Pistons,1.36
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,fanduel,FanDuel,spreads,Dallas Mavericks,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,fanduel,FanDuel,spreads,Detroit Pistons,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,fanduel,FanDuel,totals,Over,1.93
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,fanduel,FanDuel,totals,Under,1.89
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,mybookieag,MyBookie.ag,h2h,Dallas Mavericks,3.19
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,mybookieag,MyBookie.ag,h2h,Detroit Pistons,1.36
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,mybookieag,MyBookie.ag,spreads,Dallas Mavericks,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,mybookieag,MyBookie.ag,spreads,Detroit Pistons,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,draftkings,DraftKings,h2h,Dallas Mavericks,3.3
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,draftkings,DraftKings,h2h,Detroit Pistons,1.35
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,draftkings,DraftKings,spreads,Dallas Mavericks,1.93
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,draftkings,DraftKings,spreads,Detroit Pistons,1.89
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,draftkings,DraftKings,totals,Over,1.93
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,draftkings,DraftKings,totals,Under,1.89
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betrivers,BetRivers,h2h,Dallas Mavericks,3.2
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betrivers,BetRivers,h2h,Detroit Pistons,1.35
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betrivers,BetRivers,spreads,Dallas Mavericks,1.85
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betrivers,BetRivers,spreads,Detroit Pistons,1.92
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betmgm,BetMGM,h2h,Dallas Mavericks,3.2
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betmgm,BetMGM,h2h,Detroit Pistons,1.36
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betmgm,BetMGM,spreads,Dallas Mavericks,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betmgm,BetMGM,spreads,Detroit Pistons,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betmgm,BetMGM,totals,Over,1.95
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betmgm,BetMGM,totals,Under,1.87
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,lowvig,LowVig.ag,h2h,Dallas Mavericks,3.18
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,lowvig,LowVig.ag,h2h,Detroit Pistons,1.39
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,lowvig,LowVig.ag,spreads,Dallas Mavericks,1.9
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,lowvig,LowVig.ag,spreads,Detroit Pistons,1.99
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,lowvig,LowVig.ag,totals,Over,1.93
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,lowvig,LowVig.ag,totals,Under,1.93
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betonlineag,BetOnline.ag,h2h,Dallas Mavericks,3.15
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betonlineag,BetOnline.ag,h2h,Detroit Pistons,1.38
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betonlineag,BetOnline.ag,spreads,Dallas Mavericks,1.87
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betonlineag,BetOnline.ag,spreads,Detroit Pistons,1.95
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betonlineag,BetOnline.ag,totals,Over,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betonlineag,BetOnline.ag,totals,Under,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betus,BetUS,h2h,Dallas Mavericks,3.23
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betus,BetUS,h2h,Detroit Pistons,1.38
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betus,BetUS,spreads,Dallas Mavericks,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betus,BetUS,spreads,Detroit Pistons,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betus,BetUS,totals,Over,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,betus,BetUS,totals,Under,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,bovada,Bovada,h2h,Dallas Mavericks,3.0
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,bovada,Bovada,h2h,Detroit Pistons,1.42
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,bovada,Bovada,spreads,Dallas Mavericks,1.87
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,bovada,Bovada,spreads,Detroit Pistons,1.95
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,bovada,Bovada,totals,Over,1.91
+ef7b2498e8f96dce4acb89d95f814d37,NBA,Dallas Mavericks,Detroit Pistons,2025-12-19T01:40:00Z,bovada,Bovada,totals,Under,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,fanduel,FanDuel,h2h,Denver Nuggets,1.36
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,fanduel,FanDuel,h2h,Orlando Magic,3.25
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,fanduel,FanDuel,spreads,Denver Nuggets,1.94
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,fanduel,FanDuel,spreads,Orlando Magic,1.88
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,fanduel,FanDuel,totals,Over,1.88
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,fanduel,FanDuel,totals,Under,1.94
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,h2h,Denver Nuggets,1.35
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,h2h,Orlando Magic,3.25
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,spreads,Denver Nuggets,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,spreads,Orlando Magic,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,draftkings,DraftKings,h2h,Denver Nuggets,1.37
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,draftkings,DraftKings,h2h,Orlando Magic,3.2
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,draftkings,DraftKings,spreads,Denver Nuggets,1.87
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,draftkings,DraftKings,spreads,Orlando Magic,1.95
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,draftkings,DraftKings,totals,Over,1.93
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,draftkings,DraftKings,totals,Under,1.89
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betrivers,BetRivers,h2h,Denver Nuggets,1.34
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betrivers,BetRivers,h2h,Orlando Magic,3.25
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betrivers,BetRivers,spreads,Denver Nuggets,1.87
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betrivers,BetRivers,spreads,Orlando Magic,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,h2h,Denver Nuggets,1.38
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,h2h,Orlando Magic,3.19
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,spreads,Denver Nuggets,1.95
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,spreads,Orlando Magic,1.87
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.87
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.95
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,lowvig,LowVig.ag,h2h,Denver Nuggets,1.38
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,lowvig,LowVig.ag,h2h,Orlando Magic,3.22
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,lowvig,LowVig.ag,spreads,Denver Nuggets,1.99
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,lowvig,LowVig.ag,spreads,Orlando Magic,1.9
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,lowvig,LowVig.ag,totals,Over,1.88
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,lowvig,LowVig.ag,totals,Under,1.98
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betmgm,BetMGM,h2h,Denver Nuggets,1.36
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betmgm,BetMGM,h2h,Orlando Magic,3.2
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betmgm,BetMGM,spreads,Denver Nuggets,1.87
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betmgm,BetMGM,spreads,Orlando Magic,1.95
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betmgm,BetMGM,totals,Over,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betmgm,BetMGM,totals,Under,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betus,BetUS,h2h,Denver Nuggets,1.38
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betus,BetUS,h2h,Orlando Magic,3.23
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betus,BetUS,spreads,Denver Nuggets,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betus,BetUS,spreads,Orlando Magic,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betus,BetUS,totals,Over,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,betus,BetUS,totals,Under,1.91
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,bovada,Bovada,h2h,Denver Nuggets,1.36
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,bovada,Bovada,h2h,Orlando Magic,3.25
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,bovada,Bovada,spreads,Denver Nuggets,1.95
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,bovada,Bovada,spreads,Orlando Magic,1.87
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,bovada,Bovada,totals,Over,1.95
+37b74473b276a5a724ac4c141c04ce23,NBA,Denver Nuggets,Orlando Magic,2025-12-19T02:10:00Z,bovada,Bovada,totals,Under,1.87
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,fanduel,FanDuel,h2h,Golden State Warriors,1.82
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,fanduel,FanDuel,h2h,Phoenix Suns,2.04
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,fanduel,FanDuel,spreads,Golden State Warriors,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,fanduel,FanDuel,spreads,Phoenix Suns,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,fanduel,FanDuel,totals,Over,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,fanduel,FanDuel,totals,Under,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,h2h,Golden State Warriors,1.81
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,h2h,Phoenix Suns,2.01
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,spreads,Golden State Warriors,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,spreads,Phoenix Suns,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,draftkings,DraftKings,h2h,Golden State Warriors,1.74
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,draftkings,DraftKings,h2h,Phoenix Suns,2.14
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,draftkings,DraftKings,spreads,Golden State Warriors,1.95
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,draftkings,DraftKings,spreads,Phoenix Suns,1.87
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,draftkings,DraftKings,totals,Over,1.95
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,draftkings,DraftKings,totals,Under,1.87
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betrivers,BetRivers,h2h,Golden State Warriors,1.79
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betrivers,BetRivers,h2h,Phoenix Suns,2.02
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betrivers,BetRivers,spreads,Golden State Warriors,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betrivers,BetRivers,spreads,Phoenix Suns,1.87
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,h2h,Golden State Warriors,1.77
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,h2h,Phoenix Suns,2.1
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,spreads,Golden State Warriors,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,spreads,Phoenix Suns,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,lowvig,LowVig.ag,h2h,Golden State Warriors,1.78
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,lowvig,LowVig.ag,h2h,Phoenix Suns,2.12
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,lowvig,LowVig.ag,spreads,Golden State Warriors,1.94
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,lowvig,LowVig.ag,spreads,Phoenix Suns,1.94
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,lowvig,LowVig.ag,totals,Over,1.93
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,lowvig,LowVig.ag,totals,Under,1.93
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betmgm,BetMGM,h2h,Golden State Warriors,1.77
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betmgm,BetMGM,h2h,Phoenix Suns,2.05
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betmgm,BetMGM,spreads,Golden State Warriors,1.87
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betmgm,BetMGM,spreads,Phoenix Suns,1.95
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betmgm,BetMGM,totals,Over,1.87
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betmgm,BetMGM,totals,Under,1.95
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betus,BetUS,h2h,Golden State Warriors,1.77
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betus,BetUS,h2h,Phoenix Suns,2.1
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betus,BetUS,spreads,Golden State Warriors,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betus,BetUS,spreads,Phoenix Suns,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betus,BetUS,totals,Over,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,betus,BetUS,totals,Under,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,bovada,Bovada,h2h,Golden State Warriors,1.77
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,bovada,Bovada,h2h,Phoenix Suns,2.1
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,bovada,Bovada,spreads,Golden State Warriors,1.95
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,bovada,Bovada,spreads,Phoenix Suns,1.87
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,bovada,Bovada,totals,Over,1.91
+ba3c8b74f7cc686d0346a5234bd5e11a,NBA,Phoenix Suns,Golden State Warriors,2025-12-19T02:10:00Z,bovada,Bovada,totals,Under,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,fanduel,FanDuel,h2h,Los Angeles Lakers,1.25
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,fanduel,FanDuel,h2h,Utah Jazz,4.2
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,fanduel,FanDuel,spreads,Los Angeles Lakers,1.89
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,fanduel,FanDuel,spreads,Utah Jazz,1.93
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,fanduel,FanDuel,totals,Over,1.88
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,fanduel,FanDuel,totals,Under,1.94
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,h2h,Los Angeles Lakers,1.25
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,h2h,Utah Jazz,4.02
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,spreads,Los Angeles Lakers,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,spreads,Utah Jazz,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,draftkings,DraftKings,h2h,Los Angeles Lakers,1.25
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,draftkings,DraftKings,h2h,Utah Jazz,4.1
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,draftkings,DraftKings,spreads,Los Angeles Lakers,2.0
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,draftkings,DraftKings,spreads,Utah Jazz,1.83
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,draftkings,DraftKings,totals,Over,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,draftkings,DraftKings,totals,Under,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betrivers,BetRivers,h2h,Los Angeles Lakers,1.26
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betrivers,BetRivers,h2h,Utah Jazz,3.9
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betrivers,BetRivers,spreads,Los Angeles Lakers,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betrivers,BetRivers,spreads,Utah Jazz,1.87
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,h2h,Los Angeles Lakers,1.26
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,h2h,Utah Jazz,4.06
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,spreads,Los Angeles Lakers,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,spreads,Utah Jazz,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.89
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.93
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,lowvig,LowVig.ag,h2h,Los Angeles Lakers,1.26
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,lowvig,LowVig.ag,h2h,Utah Jazz,4.11
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,lowvig,LowVig.ag,spreads,Los Angeles Lakers,1.94
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,lowvig,LowVig.ag,spreads,Utah Jazz,1.94
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,lowvig,LowVig.ag,totals,Over,1.92
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,lowvig,LowVig.ag,totals,Under,1.95
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betmgm,BetMGM,h2h,Los Angeles Lakers,1.25
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betmgm,BetMGM,h2h,Utah Jazz,4.1
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betmgm,BetMGM,spreads,Los Angeles Lakers,1.98
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betmgm,BetMGM,spreads,Utah Jazz,1.85
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betmgm,BetMGM,totals,Over,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betmgm,BetMGM,totals,Under,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betus,BetUS,h2h,Los Angeles Lakers,1.26
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betus,BetUS,h2h,Utah Jazz,4.05
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betus,BetUS,spreads,Los Angeles Lakers,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betus,BetUS,spreads,Utah Jazz,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betus,BetUS,totals,Over,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,betus,BetUS,totals,Under,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,bovada,Bovada,h2h,Los Angeles Lakers,1.31
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,bovada,Bovada,h2h,Utah Jazz,3.6
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,bovada,Bovada,spreads,Los Angeles Lakers,1.95
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,bovada,Bovada,spreads,Utah Jazz,1.87
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,bovada,Bovada,totals,Over,1.91
+e910fe9181a947bc12d92330014fa0b8,NBA,Utah Jazz,Los Angeles Lakers,2025-12-19T02:10:00Z,bovada,Bovada,totals,Under,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,fanduel,FanDuel,h2h,Portland Trail Blazers,1.28
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,fanduel,FanDuel,h2h,Sacramento Kings,3.9
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,fanduel,FanDuel,spreads,Portland Trail Blazers,1.93
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,fanduel,FanDuel,spreads,Sacramento Kings,1.89
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,fanduel,FanDuel,totals,Over,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,fanduel,FanDuel,totals,Under,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,mybookieag,MyBookie.ag,h2h,Portland Trail Blazers,1.27
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,mybookieag,MyBookie.ag,h2h,Sacramento Kings,3.8
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,mybookieag,MyBookie.ag,spreads,Portland Trail Blazers,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,mybookieag,MyBookie.ag,spreads,Sacramento Kings,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,mybookieag,MyBookie.ag,totals,Over,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,mybookieag,MyBookie.ag,totals,Under,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,draftkings,DraftKings,h2h,Portland Trail Blazers,1.28
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,draftkings,DraftKings,h2h,Sacramento Kings,3.8
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,draftkings,DraftKings,spreads,Portland Trail Blazers,1.87
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,draftkings,DraftKings,spreads,Sacramento Kings,1.95
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,draftkings,DraftKings,totals,Over,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,draftkings,DraftKings,totals,Under,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betrivers,BetRivers,h2h,Portland Trail Blazers,1.27
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betrivers,BetRivers,h2h,Sacramento Kings,3.8
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betrivers,BetRivers,spreads,Portland Trail Blazers,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betrivers,BetRivers,spreads,Sacramento Kings,1.87
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betonlineag,BetOnline.ag,h2h,Portland Trail Blazers,1.3
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betonlineag,BetOnline.ag,h2h,Sacramento Kings,3.7
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betonlineag,BetOnline.ag,spreads,Portland Trail Blazers,1.95
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betonlineag,BetOnline.ag,spreads,Sacramento Kings,1.87
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betonlineag,BetOnline.ag,totals,Over,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betonlineag,BetOnline.ag,totals,Under,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,lowvig,LowVig.ag,h2h,Portland Trail Blazers,1.3
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,lowvig,LowVig.ag,h2h,Sacramento Kings,3.74
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,lowvig,LowVig.ag,spreads,Portland Trail Blazers,1.99
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,lowvig,LowVig.ag,spreads,Sacramento Kings,1.9
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,lowvig,LowVig.ag,totals,Over,1.93
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,lowvig,LowVig.ag,totals,Under,1.93
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betmgm,BetMGM,h2h,Portland Trail Blazers,1.29
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betmgm,BetMGM,h2h,Sacramento Kings,3.8
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betmgm,BetMGM,spreads,Portland Trail Blazers,1.87
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betmgm,BetMGM,spreads,Sacramento Kings,1.95
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betmgm,BetMGM,totals,Over,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betmgm,BetMGM,totals,Under,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,bovada,Bovada,h2h,Portland Trail Blazers,1.28
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,bovada,Bovada,h2h,Sacramento Kings,3.8
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,bovada,Bovada,spreads,Portland Trail Blazers,1.95
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,bovada,Bovada,spreads,Sacramento Kings,1.87
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,bovada,Bovada,totals,Over,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,bovada,Bovada,totals,Under,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betus,BetUS,h2h,Portland Trail Blazers,1.3
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betus,BetUS,h2h,Sacramento Kings,3.7
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betus,BetUS,spreads,Portland Trail Blazers,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betus,BetUS,spreads,Sacramento Kings,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betus,BetUS,totals,Over,1.91
+a63b0286fa16c7c257217fe694835392,NBA,Portland Trail Blazers,Sacramento Kings,2025-12-19T03:10:00Z,betus,BetUS,totals,Under,1.91
