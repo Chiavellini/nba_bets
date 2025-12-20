@@ -340,10 +340,9 @@ def scrape_all_teams(season='2025-26', output_file='nba_team_stats.csv'):
     available_columns = [col for col in relevant_columns if col in df.columns]
     df = df[available_columns]
 
-    # Save to parent /data folder (pipeline/data/)
+    # Save to daily/data/ directory
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    parent_dir = os.path.dirname(script_dir)
-    data_dir = os.path.join(parent_dir, "data")
+    data_dir = os.path.join(script_dir, "data")
     os.makedirs(data_dir, exist_ok=True)
 
     output_path = os.path.join(data_dir, output_file)

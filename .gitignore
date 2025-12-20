@@ -67,3 +67,8 @@ logs/
 *.tmp
 *.temp
 .cache/
+
+# CSV files (ignore all except specific ones)
+*.csv
+!backend/database/data/kg_22-14_with_rest.csv
+!backend/database/data/all_seasons.csv
