@@ -150,6 +150,10 @@ def main():
     # Check multiple possible locations
     csv_path = os.getenv('CSV_PATH', '../data/kg_22-14_with_rest.csv')
 
+    # Docker container path (first priority)
+    if not os.path.exists(csv_path):
+        csv_path = '/app/data/kg_22-14_with_rest.csv'
+
     # If CSV_PATH is relative and doesn't exist, try from scripts directory
     if not os.path.isabs(csv_path) and not os.path.exists(csv_path):
         csv_path = '../data/kg_22-14_with_rest.csv'
@@ -158,7 +162,7 @@ def main():
     if not os.path.exists(csv_path):
         csv_path = '../../database/data/kg_22-14_with_rest.csv'
 
-    # Last resort: Docker volume path
+    # Last resort: Docker volume path (old location)
     if not os.path.exists(csv_path):
         csv_path = '/data/kg_22-14_with_rest.csv'
 
@@ -182,6 +186,7 @@ def main():
         # Try multiple paths to find all_seasons.csv
         script_dir = os.path.dirname(os.path.abspath(__file__))
         possible_paths = [
+            '/app/data/all_seasons.csv',  # Docker container path (priority)
             os.getenv('ALL_SEASONS_CSV_PATH'),
             os.path.join(script_dir, '../data/all_seasons.csv'),
             os.path.join(script_dir, '../../data/all_seasons.csv'),
