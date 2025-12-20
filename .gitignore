@@ -72,3 +72,7 @@ logs/
 *.csv
 !backend/database/data/kg_22-14_with_rest.csv
 !backend/database/data/all_seasons.csv
+
+# Graphics output (ignore generated charts and analysis)
+backend/graphics/*.png
+backend/graphics/value_analysis_*.csv

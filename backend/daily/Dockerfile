@@ -1,5 +1,6 @@
-FROM python:3.9.6-slim
+FROM python:3.9-slim
 
+# Set working directory
 WORKDIR /app
 
 # Copy requirements and install Python deps
