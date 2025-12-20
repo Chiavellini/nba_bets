@@ -67,6 +67,9 @@ def get_db_connection():
     finally:
         pool.putconn(conn)
 
+# Alias for compatibility
+get_connection = get_db_connection
+
 @contextmanager
 def get_db_cursor(dict_cursor=True):
     """
