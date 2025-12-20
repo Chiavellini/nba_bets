@@ -1,10 +1,8 @@
 services:
-  daily-predictions:
-    build: .
-    container_name: nba_daily_predictions
+  fetch-data:
+    build:
+      context: ..
+      dockerfile: daily/Dockerfile
+    container_name: nba_fetch_data
     volumes:
-      - ./data:/app/backend/daily/data
-      - ../odds:/app/backend/odds
-      - ../models:/app/backend/models
-    environment:
-      - PYTHONPATH=/app
+      - ./data:/app/data

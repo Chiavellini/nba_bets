@@ -2,6 +2,7 @@ import requests
 import csv
 import os
 from datetime import datetime, timezone, timedelta
+import pytz
 
 
 # An api key is emailed to you when you sign up to a plan
@@ -45,30 +46,53 @@ if odds_response.status_code != 200:
 
 else:
     odds_json = odds_response.json()
+    print(f'Total events from API: {len(odds_json)}')
 
     # Filter games to only include those happening today
-    now_local = datetime.now().astimezone()
-    today_start = now_local.replace(hour=0, minute=0, second=0, microsecond=0)
-    today_end = today_start + timedelta(days=1)
-
+    # Use US/Eastern timezone (NBA's primary timezone) for date comparison
+    # This ensures we get all games that are "today" in the NBA's context
+    eastern = pytz.timezone('US/Eastern')
+    now_eastern = datetime.now(eastern)
+    today_eastern = now_eastern.date()  # Today's date in Eastern time
+    
     filtered_events = []
+    skipped_events = []
+    
     for event in odds_json:
         commence_time_str = event.get('commence_time', '')
         if commence_time_str:
-            commence_time = datetime.fromisoformat(
+            # Parse the commence_time (it's in UTC/ISO format)
+            commence_time_utc = datetime.fromisoformat(
                 commence_time_str.replace('Z', '+00:00')
             )
-            commence_time_local = commence_time.astimezone()
-
-            if today_start <= commence_time_local < today_end:
+            # Convert to Eastern timezone to get the date
+            commence_time_eastern = commence_time_utc.astimezone(eastern)
+            commence_date_eastern = commence_time_eastern.date()
+            
+            # Compare dates in Eastern time to see if it's today
+            if commence_date_eastern == today_eastern:
                 filtered_events.append(event)
+            else:
+                # Debug: track skipped events
+                home = event.get('home_team', 'Unknown')
+                away = event.get('away_team', 'Unknown')
+                skipped_events.append({
+                    'teams': f'{away} @ {home}',
+                    'commence_time': commence_time_str,
+                    'date_eastern': str(commence_date_eastern),
+                    'time_eastern': commence_time_eastern.strftime('%H:%M:%S %Z')
+                })
 
     odds_json = filtered_events
-    print(
-        f'Number of events today ({today_start.strftime("%Y-%m-%d")}):',
-        len(odds_json)
-    )
-    print(odds_json)
+    print(f'Games today (Eastern {today_eastern}): {len(odds_json)}')
+    
+    # Debug output if events were skipped
+    if skipped_events:
+        print(f'\n⚠️  DEBUG: {len(skipped_events)} events skipped (not today in Eastern time):')
+        for evt in skipped_events[:5]:
+            print(f'   - {evt["teams"]} on {evt["date_eastern"]} at {evt["time_eastern"]}')
+        if len(skipped_events) > 5:
+            print(f'   ... and {len(skipped_events) - 5} more')
 
     # Check the usage quota
     print('Remaining requests', odds_response.headers.get('x-requests-remaining'))
