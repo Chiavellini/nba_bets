@@ -1,7 +1,5 @@
-# Use Python 3.9.6 slim image
 FROM python:3.9.6-slim
 
-# Set working directory
 WORKDIR /app
 
 # Set environment variables
