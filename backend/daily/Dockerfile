@@ -2,33 +2,19 @@ FROM python:3.9.6-slim
 
 WORKDIR /app
 
-# Set environment variables
-ENV PYTHONUNBUFFERED=1 \
-    PYTHONDONTWRITEBYTECODE=1
+# Copy requirements and install Python deps
+COPY backend/requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
-# Install system dependencies
-RUN apt-get update && apt-get install -y \
-    gcc \
-    && rm -rf /var/lib/apt/lists/*
-
-# Install Python dependencies directly
-RUN pip install --no-cache-dir \
-    requests==2.32.3 \
-    aiohttp==3.10.11 \
-    pandas==2.2.2 \
-    numpy==1.26.4 \
-    scikit-learn==1.3.2 \
-    python-dotenv==1.0.1
-
-# Create directory structure
-RUN mkdir -p /app/backend/daily/data /app/backend/odds /app/backend/models
+# Create data directory
+RUN mkdir -p /app/backend/daily/data
 
 # Copy daily scripts
-COPY sportsbook.py teams_c.py predict_daily_games.py /app/backend/daily/
+COPY backend/daily/sportsbook.py backend/daily/teams_c.py /app/backend/daily/
 
-# Set working directory
+# Set working directory to daily
 WORKDIR /app/backend/daily
 
-# Default: just run predictions (CSVs should already exist)
-CMD ["python3", "predict_daily_games.py"]
+# Run daily pipeline
+CMD ["sh", "-c", "python teams_c.py && python sportsbook.py"]
 
