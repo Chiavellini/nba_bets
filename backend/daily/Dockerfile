@@ -13,23 +13,24 @@ RUN apt-get update && apt-get install -y \
     gcc \
     && rm -rf /var/lib/apt/lists/*
 
-# Copy requirements file (from backend/ directory)
-COPY requirements.txt .
+# Install Python dependencies directly
+RUN pip install --no-cache-dir \
+    requests==2.32.3 \
+    aiohttp==3.10.11 \
+    pandas==2.2.2 \
+    numpy==1.26.4 \
+    scikit-learn==1.3.2 \
+    python-dotenv==1.0.1
 
-# Install Python dependencies
-RUN pip install --no-cache-dir -r requirements.txt
+# Create directory structure
+RUN mkdir -p /app/backend/daily/data /app/backend/odds /app/backend/models
 
-# Create directory structure that matches backend/daily/
-# Scripts will save CSVs directly in the daily/data/ directory
-RUN mkdir -p /app/backend/daily/data
+# Copy daily scripts
+COPY sportsbook.py teams_c.py predict_daily_games.py /app/backend/daily/
 
-# Copy daily scripts to backend/daily/
-COPY daily/sportsbook.py daily/teams_c.py /app/backend/daily/
-
-# Set working directory to match script location
+# Set working directory
 WORKDIR /app/backend/daily
 
-# Run the daily scripts with cleanup of old CSVs
-# First clean existing CSVs, then run both scripts
-CMD sh -c "echo 'Cleaning existing CSV files...' && rm -f data/*.csv 2>/dev/null && echo 'Running sportsbook.py...' && python3 sportsbook.py && echo 'Running teams_c.py...' && python3 teams_c.py && echo 'Done! CSV files saved to data/ directory'"
+# Default: just run predictions (CSVs should already exist)
+CMD ["python3", "predict_daily_games.py"]
 

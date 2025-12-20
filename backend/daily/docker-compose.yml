@@ -1,0 +1,10 @@
+services:
+  daily-predictions:
+    build: .
+    container_name: nba_daily_predictions
+    volumes:
+      - ./data:/app/backend/daily/data
+      - ../odds:/app/backend/odds
+      - ../models:/app/backend/models
+    environment:
+      - PYTHONPATH=/app

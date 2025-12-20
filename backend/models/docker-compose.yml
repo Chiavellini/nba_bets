@@ -1,0 +1,23 @@
+services:
+  model-trainer:
+    build: .
+    container_name: nba_model_trainer
+    env_file:
+      - .env
+    environment:
+      DB_HOST: ${DB_HOST}
+      DB_PORT: ${DB_PORT}
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      N_CLUSTERS: ${N_CLUSTERS}
+      RANDOM_STATE: ${RANDOM_STATE}
+      MODEL_OUTPUT_PATH: ${MODEL_OUTPUT_PATH}
+    volumes:
+      # Mount models directory to save trained models
+      - ./:/app/models
+      # Mount database module for connection.py
+      - ../database/connection.py:/app/database/connection.py
+      - ../database/__init__.py:/app/database/__init__.py
+    network_mode: host  # Access localhost database
+    command: python -m models.predictor
