@@ -114,8 +114,7 @@ else:
     # Export to CSV
     # Save to daily/data/ directory
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    parent_dir = os.path.dirname(script_dir)
-    data_dir = os.path.join(parent_dir, 'data')
+    data_dir = os.path.join(script_dir, 'data')
     os.makedirs(data_dir, exist_ok=True)
 
     csv_filename = f'sportsbook_{datetime.now().strftime("%Y%m%d_%H%M%S")}.csv'
